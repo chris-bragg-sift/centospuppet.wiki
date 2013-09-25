@@ -10,16 +10,12 @@ wget http://www.mirrorservice.org/sites/dl.fedoraproject.org/pub/epel//6/x86_64/
 </pre>
 and install.
 
-; yum install puppet-server
-# yum  yum install foreman-mysql mysql-devel ruby-mysql mysql-server
-# yum install httpd httpd-devel ruby-devel rubygems mod_ssl mod_passenger
-# yum install ruby193-rubygem-passenger rubygem-passenger ruby193-rubygem-passenger-native rubygem-passenger-native mod_passenger rubygem-mysql2.x86_64 ruby193-rubygem-mysql2.x86_64
-# yum install make curl-devel openssl-devel gcc gcc-c++.x86_64
-# yum install foreman-compute
-# yum install foreman-console
-# yum install foreman-libvirt
-# yum install foreman-cli
-# yum install foreman-proxy
+* yum install puppet-server
+* yum  yum install foreman-mysql mysql-devel ruby-mysql mysql-server
+* yum install httpd httpd-devel ruby-devel rubygems mod_ssl mod_passenger
+* yum install ruby193-rubygem-passenger rubygem-passenger ruby193-rubygem-passenger-native rubygem-passenger-native mod_passenger rubygem-mysql2.x86_64 ruby193-rubygem-mysql2.x86_64
+* yum install make curl-devel openssl-devel gcc gcc-c++.x86_64
+* yum install foreman-compute foreman-console foreman-libvirt foreman-cli foreman-proxy
 
 
 ===Install passenger===
