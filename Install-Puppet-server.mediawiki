@@ -1,0 +1,11 @@
+===Install puppet master server===
+Below are my idiot proof notes for building a puppet master / foreman server. 
+Plus foreman proxy server. So I dont have to remember.
+
+Get the repos.
+<pre>
+wget http://yum.theforeman.org/releases/latest/el6/x86_64/foreman-release-1.2.2-1.el6.noarch.rpm
+wget http://yum.puppetlabs.com/el/6/products/x86_64/puppetlabs-release-6-7.noarch.rpm
+wget http://www.mirrorservice.org/sites/dl.fedoraproject.org/pub/epel//6/x86_64/epel-release-6-8.noarch.rpm
+</pre>
+and install.
