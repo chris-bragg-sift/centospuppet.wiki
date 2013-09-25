@@ -10,7 +10,7 @@ wget http://www.mirrorservice.org/sites/dl.fedoraproject.org/pub/epel//6/x86_64/
 </pre>
 and install.
 
-= yum install puppet-server
+? yum install puppet-server
 # yum  yum install foreman-mysql mysql-devel ruby-mysql mysql-server
 # yum install httpd httpd-devel ruby-devel rubygems mod_ssl mod_passenger
 # yum install ruby193-rubygem-passenger rubygem-passenger ruby193-rubygem-passenger-native rubygem-passenger-native mod_passenger rubygem-mysql2.x86_64 ruby193-rubygem-mysql2.x86_64
