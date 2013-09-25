@@ -12,3 +12,7 @@ and install.
 
 ===Install passenger===
 http://projects.reductivelabs.com/projects/puppet/wiki/Using_Passenger
+
+Rake command must be full path to correct ruby.
+In /usr/share/foreman to initialize db and set up product.
+<pre>/usr/bin/ruby193-rake db:migrate RAILS_ENV="production"</pre>
