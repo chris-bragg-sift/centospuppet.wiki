@@ -24,3 +24,6 @@ http://projects.reductivelabs.com/projects/puppet/wiki/Using_Passenger
 Rake command must be full path to correct ruby.
 In /usr/share/foreman to initialize db and set up product.
 <pre>/usr/bin/ruby193-rake db:migrate RAILS_ENV="production"</pre>
+
+===Foreman Proxy setup - read the DNS keys bit well===
+http://sysadminpy.com/sysadmin/2012/04/05/setting-up-foreman-on-centosrhel-57-part-2/
