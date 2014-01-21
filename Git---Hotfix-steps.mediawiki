@@ -1,0 +1,39 @@
+   52  gitflow
+   53  git-flow
+   54  git checkout
+   55  history | grep git
+   67  git clone http://cbragg@officegi01.uk.sift.com/git/puppet-modules.git
+   71  git branch
+   72  git branch -v
+   86  git clone http://cbragg@officegi01.uk.sift.com/git/office-hiera.git
+   91  git branch -v
+   92  git fetch develop
+   94  git branch -v
+   95  git fetch development
+   96  git checkout development
+   97  git branch -v
+  103  git branch -d development
+  104  git branch -b master
+  105  git branch
+  106  git branch master
+  107  git branch -h
+  108  git
+  109  git status
+  110  git branch -v
+  111  git branch -b
+  113  git checkout master
+  115  git branch -v
+  116  git branch -d development
+  117  git branch -v
+  118  git checkout --track origin/development
+  119  git branch -v
+  129  git branch -v
+  131  git-flow hotfix start 0.6.9
+  132  git flow init
+  133  git flow hotfix start 0.6.9
+  135  git status
+  136  git branch -v
+  137  git flow init
+  138  git flow hotfix start 0.6.9
+  139  git status
+  215  git status
