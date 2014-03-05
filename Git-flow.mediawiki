@@ -33,11 +33,36 @@ Push you new file up to github.com
   git push origin
 
 ===Initialise and utilize GitFlow===
+Using gitflow model for your project requires that you initialise the gitflow process first.
+list commands 
+  git flow
+Initialize a new gitflow process model.
+  git flow init
+Create a new develop branch
+  git push origin develop
+Check you branches
+  git branch -v
 
-  940  history | grep git
-  941  git flow init
-  942  git flow init
-  950  yum install gitflow
-  957  git status
-  958  git flow init
-  959  git branch -v
+===GitFlow releases===
+Start a new release.
+  git flow release start 1.0
+Update the CHANGELOG and VERSION files
+Commit your new release changes
+  git commit -a -m  "bump version and changelog"
+Now you have finished your release.
+  git flow release finish 1.0
+Now push to master and develop branches
+  git push origin master
+  git push origin develop
+  git push --tags
+
+===Checkout your new release on live===
+Now you need to deploy your new release on the live site.
+  git fetch
+Check what tags are available.
+  git tag
+Change to the new tag pull down the new release.
+This puts you onto the new release.
+  git checkout -b 1.0.1 1.0.1
+Delete an old branch or release 
+  git branch -d develop
