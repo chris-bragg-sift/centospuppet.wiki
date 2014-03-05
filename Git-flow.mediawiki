@@ -1,0 +1,43 @@
+===Add a new folder to a new repo===
+GitHub.com repo created now you need to populate with so code.
+
+==Initialise your new repo locally==
+Go to your project folder and initialise git.
+Check
+  git status
+Initialise
+  git init
+Add all the files in folder "." subdirectories.
+  git add .
+Get status report
+  git status
+Check you can connect to github.com
+  ssh -v git@github.com:
+Commit your newly created repo.
+  git commit -m "BraggMail UI init commit"
+Add the remote repo locally to allow you to just check out "braggmail"
+  git remote add origin git@github.com:SiftOperations/braggmailui.git
+Push everything back to the master
+  git push -u origin master
+
+==Adding new code==
+Status check should show a new file or changes
+  git status
+Add a specific file or all "."  
+  git add siftmedia.uk.conf
+Commit your code with comment.
+  git commit -m "adding httpd config file"
+Or shorthand
+  git commit -a -m "message"
+Push you new file up to github.com
+  git push origin
+
+===Initialise and utilize GitFlow===
+
+  940  history | grep git
+  941  git flow init
+  942  git flow init
+  950  yum install gitflow
+  957  git status
+  958  git flow init
+  959  git branch -v
