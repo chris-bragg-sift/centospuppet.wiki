@@ -1,7 +1,7 @@
-===Add a new folder to a new repo===
+==Add a new folder to a new repo==
 GitHub.com repo created now you need to populate with so code.
 
-==Initialise your new repo locally==
+===Initialise your new repo locally===
 Go to your project folder and initialise git.
 Check
   git status
@@ -20,7 +20,7 @@ Add the remote repo locally to allow you to just check out "braggmail"
 Push everything back to the master
   git push -u origin master
 
-==Adding new code==
+===Adding new code===
 Status check should show a new file or changes
   git status
 Add a specific file or all "."  
