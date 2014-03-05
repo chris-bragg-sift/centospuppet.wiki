@@ -64,5 +64,25 @@ Check what tags are available.
 Change to the new tag pull down the new release.
 This puts you onto the new release.
   git checkout -b 1.0.1 1.0.1
-Delete an old branch or release 
+Delete an old branch or releases (doesnt actually delete anything just reference).
   git branch -d develop
+You can always recreate them 
+  git checkout develop
+
+===Hotfix steps===
+Do a hotfix if you dont think it warrants a new release.
+  git flow hotfix start 1.0.1.1
+  git branch -v
+Make your changes to a file or couple of files then 
+  git commit -a -m "altered config.js again"
+  git status
+Edit the changelog and version file
+  git -a -m "bump version and changelog"
+  git commit -a -m "bump version and changelog"
+Finish the hotfix process this back merges into master and develop  
+ git flow hotfix finish 1.0.1.1
+Push back to the main repos.
+  git push origin develop
+  git push origin master
+  git push --tags
+
