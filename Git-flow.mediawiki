@@ -77,7 +77,6 @@ Make your changes to a file or couple of files then
   git commit -a -m "altered config.js again"
   git status
 Edit the changelog and version file
-  git -a -m "bump version and changelog"
   git commit -a -m "bump version and changelog"
 Finish the hotfix process this back merges into master and develop  
  git flow hotfix finish 1.0.1.1
