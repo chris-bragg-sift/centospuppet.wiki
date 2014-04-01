@@ -158,3 +158,9 @@ A deploy script for remote execution - requires deploy keys.
     </body>
     </html>
 </pre>
+
+===Argh git out of sync master develop - develop good sync with master===
+<pre>
+git checkout master
+git reset --hard develop
+</pre>
