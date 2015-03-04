@@ -87,7 +87,7 @@ Push back to the main repos.
 
 ===Submodules===
 Add a new submodule to your project.
-  git add submodule https://github.com/joevallender/slim-php-mongo-rest.git
+  git submodule add https://github.com/joevallender/slim-php-mongo-rest.git
 Check it has been added.
   vi .gitmodules
 Check in your new changes.
