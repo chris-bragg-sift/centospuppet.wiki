@@ -12,7 +12,8 @@ Insert into a table if the address does not exist, if it does update the table w
         '',
         '',
         'lunch-beat,tax,extra,connect,sponsor,lms',
-        0,1
+        0,
+        1
     )
     ON
     duplicate KEY
