@@ -1,4 +1,4 @@
-# MySQL SQL Upsert
+## MySQL SQL Upsert
 Insert into a table if the address does not exist, if it does update the table with the fields following update.
 
     INSERT
